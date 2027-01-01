@@ -1,6 +1,5 @@
 # azzurro-hotel-agent
 
-
 # Azzurro Hotel Operations Agent
 
 An autonomous Python agent built to manage a 20-room, 4-floor hotel via the Azzurro Hotels REST API (`06:00`–`22:00`).
